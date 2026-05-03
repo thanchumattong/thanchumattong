@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mật Tông Thần Chú | Tantric Mantra Collection</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600;700&family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #c9a84c;
+    --gold-light: #e8cc7a;
+    --gold-dim: #7a5f28;
+    --crimson: #8b1a1a;
+    --deep: #0a0608;
+    --dark: #110d10;
+    --surface: #1a1218;
+    --surface2: #221820;
+    --text: #e8ddd0;
+    --text-dim: #9a8878;
+    --lotus: #c06080;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--deep);
+    color: var(--text);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-weight: 300;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ─── BACKGROUND ─── */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background:
+      radial-gradient(ellipse 60% 40% at 20% 10%, rgba(139,26,26,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 60% at 80% 90%, rgba(192,96,128,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 80% 50% at 50% 50%, rgba(201,168,76,0.04) 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+
+  /* ─── MANDALA WATERMARK ─── */
+  body::after {
+    content: '☸';
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 70vw;
+    color: rgba(201,168,76,0.015);
+    pointer-events: none; z-index: 0;
+    animation: rotateSlow 120s linear infinite;
+  }
+  @keyframes rotateSlow { to { transform: translate(-50%,-50%) rotate(360deg); } }
+
+  /* ─── HEADER ─── */
+  header {
+    position: relative; z-index: 10;
+    text-align: center;
+    padding: 60px 20px 40px;
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .header-symbol {
+    font-size: 3rem;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 16px;
+    animation: pulse 4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 0.7; text-shadow: 0 0 20px rgba(201,168,76,0.3); }
+    50% { opacity: 1; text-shadow: 0 0 40px rgba(201,168,76,0.8), 0 0 80px rgba(201,168,76,0.3); }
+  }
+
+  header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--gold-light);
+    text-shadow: 0 0 40px rgba(201,168,76,0.4);
+    line-height: 1.2;
+  }
+
+  header .subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(0.95rem, 2vw, 1.2rem);
+    color: var(--text-dim);
+    margin-top: 10px;
+    letter-spacing: 0.05em;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10,6,8,0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201,168,76,0.12);
+    padding: 0 20px;
+    display: flex; align-items: center; gap: 8px;
+    flex-wrap: wrap; justify-content: center;
+    min-height: 52px;
+  }
+
+  nav a {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--text-dim);
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 2px;
+    transition: color 0.2s, background 0.2s;
+    white-space: nowrap;
+  }
+  nav a:hover, nav a.active {
+    color: var(--gold);
+    background: rgba(201,168,76,0.08);
+  }
+
+  /* ─── LAYOUT ─── */
+  .wrapper {
+    position: relative; z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 40px;
+    padding-top: 50px;
+    padding-bottom: 80px;
+  }
+
+  @media (max-width: 860px) {
+    .wrapper { grid-template-columns: 1fr; }
+  }
+
+  /* ─── MAIN POSTS ─── */
+  main { display: flex; flex-direction: column; gap: 40px; }
+
+  /* ─── FEATURED HERO POST ─── */
+  .post-hero {
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    animation: fadeIn 0.8s ease both;
+  }
+  .post-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(139,26,26,0.08), transparent 60%);
+    pointer-events: none;
+  }
+
+  .post-hero-banner {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    opacity: 0.7;
+  }
+
+  .post-hero-body {
+    padding: 28px 32px;
+  }
+
+  .post-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    text-transform: uppercase;
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 3px 10px;
+    display: inline-block;
+    margin-bottom: 14px;
+    border-radius: 2px;
+  }
+
+  .post-hero h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.3rem, 2.5vw, 1.9rem);
+    font-weight: 600;
+    color: var(--gold-light);
+    line-height: 1.35;
+    margin-bottom: 12px;
+    text-shadow: 0 0 20px rgba(201,168,76,0.2);
+  }
+
+  .post-hero .excerpt {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--text-dim);
+    margin-bottom: 20px;
+  }
+
+  .post-meta {
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    display: flex; gap: 16px; flex-wrap: wrap;
+    align-items: center;
+    border-top: 1px solid rgba(201,168,76,0.1);
+    padding-top: 16px;
+    margin-top: 4px;
+  }
+
+  .post-meta span { display: flex; align-items: center; gap: 5px; }
+
+  /* ─── STANDARD POST CARD ─── */
+  .post-card {
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.12);
+    border-radius: 4px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0;
+    overflow: hidden;
+    transition: border-color 0.3s, transform 0.3s;
+    animation: fadeIn 0.8s ease both;
+  }
+  .post-card:hover {
+    border-color: rgba(201,168,76,0.4);
+    transform: translateY(-2px);
+  }
+
+  .post-card-num {
+    background: rgba(201,168,76,0.06);
+    border-right: 1px solid rgba(201,168,76,0.1);
+    padding: 24px 20px;
+    display: flex; align-items: flex-start; justify-content: center;
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem;
+    color: rgba(201,168,76,0.3);
+    min-width: 64px;
+  }
+
+  .post-card-body { padding: 22px 26px; }
+
+  .post-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+    line-height: 1.4;
+  }
+
+  .post-card .excerpt {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text-dim);
+    margin-bottom: 14px;
+  }
+
+  .btn-read {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 5px 14px;
+    border-radius: 2px;
+    display: inline-block;
+    transition: background 0.2s, color 0.2s;
+  }
+  .btn-read:hover {
+    background: rgba(201,168,76,0.12);
+    color: var(--gold-light);
+  }
+
+  /* ─── VIDEO EMBED ─── */
+  .video-block {
+    margin-top: 14px;
+    border-radius: 3px;
+    overflow: hidden;
+    border: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .video-block iframe {
+    width: 100%; height: 0;
+    padding-bottom: 56.25%;
+    position: relative;
+    display: block;
+  }
+
+  .yt-thumb {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 3px;
+  }
+  .yt-thumb img {
+    width: 100%; display: block;
+    transition: transform 0.4s ease, opacity 0.3s;
+  }
+  .yt-thumb:hover img { transform: scale(1.04); opacity: 0.85; }
+  .yt-thumb .play-btn {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+    width: 60px; height: 60px;
+    background: rgba(201,168,76,0.9);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem;
+    color: var(--deep);
+    box-shadow: 0 0 30px rgba(201,168,76,0.5);
+    transition: transform 0.2s, background 0.2s;
+  }
+  .yt-thumb:hover .play-btn {
+    transform: translate(-50%,-50%) scale(1.1);
+    background: var(--gold-light);
+  }
+  .yt-thumb .vid-title {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(transparent, rgba(10,6,8,0.9));
+    padding: 30px 14px 12px;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+  }
+
+  /* ─── SIDEBAR ─── */
+  aside { display: flex; flex-direction: column; gap: 28px; }
+
+  .widget {
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.12);
+    border-radius: 4px;
+    padding: 24px;
+    animation: fadeIn 1s ease both;
+  }
+
+  .widget-title {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .widget-title::before {
+    content: '◆'; font-size: 0.5rem; color: var(--gold-dim);
+  }
+
+  /* Search */
+  .search-box {
+    display: flex; gap: 0;
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .search-box input {
+    flex: 1;
+    background: rgba(201,168,76,0.04);
+    border: none; outline: none;
+    padding: 10px 14px;
+    color: var(--text);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 0.85rem;
+  }
+  .search-box input::placeholder { color: var(--text-dim); }
+  .search-box button {
+    background: rgba(201,168,76,0.15);
+    border: none; cursor: pointer;
+    padding: 10px 14px;
+    color: var(--gold);
+    font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+  .search-box button:hover { background: rgba(201,168,76,0.3); }
+
+  /* Category list */
+  .cat-list { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+  .cat-list li a {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 8px 10px;
+    border-radius: 3px;
+    text-decoration: none;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    transition: background 0.2s, color 0.2s;
+  }
+  .cat-list li a:hover {
+    background: rgba(201,168,76,0.08);
+    color: var(--gold-light);
+  }
+  .cat-list li a .count {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    color: var(--gold-dim);
+    background: rgba(201,168,76,0.08);
+    padding: 2px 8px;
+    border-radius: 10px;
+  }
+
+  /* Recent posts */
+  .recent-item {
+    display: flex; gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(201,168,76,0.07);
+  }
+  .recent-item:last-child { border-bottom: none; }
+  .recent-item .ri-num {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    color: rgba(201,168,76,0.25);
+    min-width: 28px;
+  }
+  .recent-item .ri-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: var(--text-dim);
+  }
+  .recent-item a { color: inherit; text-decoration: none; }
+  .recent-item a:hover { color: var(--gold-light); }
+
+  /* Tags */
+  .tag-cloud { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag-cloud a {
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    border: 1px solid rgba(201,168,76,0.2);
+    color: var(--text-dim);
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 2px;
+    transition: all 0.2s;
+  }
+  .tag-cloud a:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: rgba(201,168,76,0.06);
+  }
+
+  /* Mantra highlight box */
+  .mantra-box {
+    background: linear-gradient(135deg, rgba(139,26,26,0.12), rgba(201,168,76,0.06));
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 3px;
+    padding: 18px 20px;
+    text-align: center;
+    margin-top: 4px;
+  }
+  .mantra-box .sanskrit {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--gold-light);
+    line-height: 1.6;
+    text-shadow: 0 0 20px rgba(201,168,76,0.3);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .mantra-box .translation {
+    font-size: 0.78rem;
+    color: var(--text-dim);
+    letter-spacing: 0.04em;
+  }
+
+  /* ─── ADD POST MODAL ─── */
+  #modal-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.8);
+    z-index: 1000;
+    align-items: center; justify-content: center;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+  }
+  #modal-overlay.open { display: flex; }
+
+  .modal {
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 6px;
+    width: 100%; max-width: 620px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 36px;
+    position: relative;
+    animation: slideUp 0.3s ease;
+  }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .modal-close {
+    position: absolute; top: 16px; right: 20px;
+    background: none; border: none;
+    color: var(--text-dim); font-size: 1.3rem;
+    cursor: pointer; transition: color 0.2s;
+  }
+  .modal-close:hover { color: var(--gold); }
+
+  .modal h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    color: var(--gold-light);
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .form-group {
+    margin-bottom: 18px;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+
+  .form-group label {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--gold-dim);
+    font-family: 'Cinzel', serif;
+    text-transform: uppercase;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    background: rgba(201,168,76,0.04);
+    border: 1px solid rgba(201,168,76,0.18);
+    border-radius: 3px;
+    padding: 10px 14px;
+    color: var(--text);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+    resize: vertical;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    border-color: rgba(201,168,76,0.5);
+    background: rgba(201,168,76,0.06);
+  }
+  .form-group select option {
+    background: var(--surface);
+    color: var(--text);
+  }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 500px) { .form-row { grid-template-columns: 1fr; } }
+
+  .btn-submit {
+    width: 100%;
+    background: linear-gradient(135deg, var(--gold-dim), var(--gold));
+    border: none;
+    border-radius: 3px;
+    padding: 13px;
+    color: var(--deep);
+    font-family: 'Cinzel', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: opacity 0.2s, transform 0.2s;
+  }
+  .btn-submit:hover { opacity: 0.9; transform: translateY(-1px); }
+
+  /* ─── FAB ─── */
+  .fab {
+    position: fixed;
+    bottom: 32px; right: 32px; z-index: 200;
+    background: linear-gradient(135deg, var(--gold-dim), var(--gold));
+    border: none; border-radius: 50%;
+    width: 56px; height: 56px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; color: var(--deep);
+    cursor: pointer;
+    box-shadow: 0 4px 24px rgba(201,168,76,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .fab:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 32px rgba(201,168,76,0.6);
+  }
+  .fab-tooltip {
+    position: absolute; right: 66px;
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.2);
+    color: var(--gold);
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    padding: 5px 12px;
+    border-radius: 3px;
+    white-space: nowrap;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.2s;
+  }
+  .fab:hover .fab-tooltip { opacity: 1; }
+
+  /* ─── PAGINATION ─── */
+  .pagination {
+    display: flex; gap: 8px; justify-content: center;
+    margin-top: 10px;
+  }
+  .pagination a {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    border: 1px solid rgba(201,168,76,0.2);
+    color: var(--text-dim);
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 3px;
+    transition: all 0.2s;
+  }
+  .pagination a:hover, .pagination a.current {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: rgba(201,168,76,0.08);
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    position: relative; z-index: 1;
+    text-align: center;
+    padding: 36px 20px;
+    border-top: 1px solid rgba(201,168,76,0.1);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--text-dim);
+  }
+  footer span { color: var(--gold-dim); }
+
+  /* ANIMATION */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .post-card:nth-child(2) { animation-delay: 0.1s; }
+  .post-card:nth-child(3) { animation-delay: 0.2s; }
+  .post-card:nth-child(4) { animation-delay: 0.3s; }
+  .post-card:nth-child(5) { animation-delay: 0.4s; }
+
+  /* ─── NOTIFICATION ─── */
+  #toast {
+    position: fixed; bottom: 100px; right: 32px;
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    z-index: 500;
+    transform: translateX(200%);
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  }
+  #toast.show { transform: translateX(0); }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <span class="header-symbol">☸</span>
+  <h1>Mật Tông Thần Chú</h1>
+  <p class="subtitle">Kho Tàng Mật Chú — Tantric Mantra Archive</p>
+</header>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="active">Tất Cả</a>
+  <a href="#">Quán Âm Bồ Tát</a>
+  <a href="#">Văn Thù Sư Lợi</a>
+  <a href="#">Địa Tạng</a>
+  <a href="#">Phổ Hiền</a>
+  <a href="#">Kim Cương</a>
+  <a href="#">Lục Tự Đại Minh</a>
+  <a href="#">Thần Chú Tâm Kinh</a>
+  <a href="#">Video</a>
+</nav>
+
+<div class="wrapper">
+  <!-- MAIN -->
+  <main id="post-list">
+
+    <!-- HERO POST -->
+    <article class="post-hero" id="om-mani">
+      <div class="post-hero-body">
+        <span class="post-tag">Thần Chú Nổi Bật</span>
+        <h2>OM MANI PADME HUM — Lục Tự Đại Minh Chú</h2>
+        <p class="excerpt">
+          Thần chú sáu chữ của Bồ Tát Quán Thế Âm — biểu tượng của lòng từ bi và trí tuệ viên mãn.
+          "Chân ngọc trong hoa sen" — mỗi chữ tương ứng với sáu cõi luân hồi, thanh tịnh sáu cõi ấy
+          bằng sáu phẩm chất giải thoát: từ bi, trí tuệ, kiên nhẫn, siêng năng, thiền định và trì giới.
+        </p>
+
+        <!-- YouTube Embed -->
+        <div class="video-block">
+          <div class="yt-thumb" onclick="loadYT(this, 'N6UQiuHKLrU')">
+            <img src="https://img.youtube.com/vi/N6UQiuHKLrU/hqdefault.jpg" alt="Om Mani Padme Hum">
+            <div class="play-btn">▶</div>
+            <div class="vid-title">OM MANI PADME HUM — 108 lần trì tụng</div>
+          </div>
+        </div>
+
+        <div class="post-meta">
+          <span>📅 Cập nhật: 01/05/2026</span>
+          <span>🏷️ Quán Âm · Lục Tự</span>
+          <span>👁️ 8.421 lượt xem</span>
+          <a href="#" class="btn-read" style="margin-left:auto">Đọc Thêm →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- POST 2 -->
+    <article class="post-card">
+      <div class="post-card-num">02</div>
+      <div class="post-card-body">
+        <span class="post-tag">Kim Cương Thừa</span>
+        <h3>OM AH HUM VAJRA GURU PADMA SIDDHI HUM</h3>
+        <p class="excerpt">
+          Thần chú Kim Cương Thượng Sư — Vajra Guru Mantra của Đức Liên Hoa Sanh (Padmasambhava).
+          Được xem là thần chú quyền năng nhất trong Tây Tạng Mật Tông, chứa đựng toàn bộ gia trì
+          của thân khẩu ý Phật, Pháp, Tăng.
+        </p>
+        <div class="video-block">
+          <div class="yt-thumb" onclick="loadYT(this, 'yrOTGCCIB2M')">
+            <img src="https://img.youtube.com/vi/yrOTGCCIB2M/hqdefault.jpg" alt="Vajra Guru Mantra">
+            <div class="play-btn">▶</div>
+            <div class="vid-title">Vajra Guru Mantra — Đức Liên Hoa Sanh</div>
+          </div>
+        </div>
+        <div class="post-meta" style="margin-top:14px">
+          <span>📅 28/04/2026</span>
+          <span>🏷️ Kim Cương Thừa · Padmasambhava</span>
+          <a href="#" class="btn-read" style="margin-left:auto">Đọc Thêm →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- POST 3 -->
+    <article class="post-card">
+      <div class="post-card-num">03</div>
+      <div class="post-card-body">
+        <span class="post-tag">Văn Thù Sư Lợi</span>
+        <h3>OM AH RA PA TSA NA DHI — Văn Thù Sư Lợi Thần Chú</h3>
+        <p class="excerpt">
+          Thần chú của Bồ Tát Văn Thù Sư Lợi — biểu tượng của trí tuệ Bát Nhã. Trì tụng thần chú
+          này giúp khai mở trí tuệ, tăng trưởng khả năng học hỏi, nhớ giáo pháp và thấu hiểu tánh không.
+        </p>
+        <div class="video-block">
+          <div class="yt-thumb" onclick="loadYT(this, 'QZvV3RRRuyY')">
+            <img src="https://img.youtube.com/vi/QZvV3RRRuyY/hqdefault.jpg" alt="Manjushri Mantra">
+            <div class="play-btn">▶</div>
+            <div class="vid-title">Văn Thù Thần Chú — 108 lần</div>
+          </div>
+        </div>
+        <div class="post-meta" style="margin-top:14px">
+          <span>📅 25/04/2026</span>
+          <span>🏷️ Văn Thù · Trí Tuệ</span>
+          <a href="#" class="btn-read" style="margin-left:auto">Đọc Thêm →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- POST 4 -->
+    <article class="post-card">
+      <div class="post-card-num">04</div>
+      <div class="post-card-body">
+        <span class="post-tag">Tara</span>
+        <h3>OM TARE TUTTARE TURE SOHA — Lục Độ Phật Mẫu Tara</h3>
+        <p class="excerpt">
+          Thần chú của Tara Xanh — Phật Mẫu bảo hộ khỏi tám nỗi sợ hãi. Nhanh chóng nhất
+          trong việc ứng đáp lời nguyện cầu, Tara hiện thân từ nước mắt của Quán Thế Âm Bồ Tát.
+        </p>
+        <div class="video-block">
+          <div class="yt-thumb" onclick="loadYT(this, 'FGVnxjPUVBo')">
+            <img src="https://img.youtube.com/vi/FGVnxjPUVBo/hqdefault.jpg" alt="Green Tara Mantra">
+            <div class="play-btn">▶</div>
+            <div class="vid-title">Green Tara Mantra — Om Tare Tuttare</div>
+          </div>
+        </div>
+        <div class="post-meta" style="margin-top:14px">
+          <span>📅 20/04/2026</span>
+          <span>🏷️ Tara · Phật Mẫu</span>
+          <a href="#" class="btn-read" style="margin-left:auto">Đọc Thêm →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- POST 5 -->
+    <article class="post-card">
+      <div class="post-card-num">05</div>
+      <div class="post-card-body">
+        <span class="post-tag">Địa Tạng</span>
+        <h3>OM HA HA HA VISMAYE SVAHA — Địa Tạng Vương Thần Chú</h3>
+        <p class="excerpt">
+          Thần chú của Địa Tạng Vương Bồ Tát — vị Bồ Tát của địa ngục và nguyện lực vô biên.
+          "Địa ngục chưa trống, thề không thành Phật" — trì tụng giúp siêu độ vong linh và tích lũy phước đức.
+        </p>
+        <div class="post-meta" style="margin-top:14px">
+          <span>📅 15/04/2026</span>
+          <span>🏷️ Địa Tạng · Siêu Độ</span>
+          <a href="#" class="btn-read" style="margin-left:auto">Đọc Thêm →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <a href="#" class="current">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">→</a>
+    </div>
+
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside>
+
+    <!-- SEARCH -->
+    <div class="widget">
+      <div class="widget-title">Tìm Kiếm</div>
+      <div class="search-box">
+        <input type="text" placeholder="Tìm thần chú…" id="search-input">
+        <button onclick="doSearch()">🔍</button>
+      </div>
+    </div>
+
+    <!-- DAILY MANTRA -->
+    <div class="widget">
+      <div class="widget-title">Thần Chú Hôm Nay</div>
+      <div class="mantra-box">
+        <span class="sanskrit">OM MANI PADME HUM</span>
+        <span class="translation">Chân ngọc trong đóa hoa sen</span>
+      </div>
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="widget">
+      <div class="widget-title">Danh Mục</div>
+      <ul class="cat-list">
+        <li><a href="#">☸ Quán Âm Bồ Tát <span class="count">12</span></a></li>
+        <li><a href="#">☸ Văn Thù Sư Lợi <span class="count">8</span></a></li>
+        <li><a href="#">☸ Kim Cương Thừa <span class="count">15</span></a></li>
+        <li><a href="#">☸ Phật Mẫu Tara <span class="count">6</span></a></li>
+        <li><a href="#">☸ Địa Tạng Vương <span class="count">5</span></a></li>
+        <li><a href="#">☸ Phổ Hiền Bồ Tát <span class="count">4</span></a></li>
+        <li><a href="#">☸ Dược Sư Phật <span class="count">7</span></a></li>
+        <li><a href="#">☸ Amitabha · A Di Đà <span class="count">9</span></a></li>
+      </ul>
+    </div>
+
+    <!-- RECENT -->
+    <div class="widget">
+      <div class="widget-title">Bài Viết Gần Đây</div>
+      <div class="recent-item"><span class="ri-num">01</span><div class="ri-text"><a href="#">Om Mani Padme Hum — ý nghĩa sáu chữ đầy đủ nhất</a></div></div>
+      <div class="recent-item"><span class="ri-num">02</span><div class="ri-text"><a href="#">Vajra Guru Mantra — cách trì tụng đúng pháp</a></div></div>
+      <div class="recent-item"><span class="ri-num">03</span><div class="ri-text"><a href="#">Thần chú Văn Thù — khai mở trí tuệ</a></div></div>
+      <div class="recent-item"><span class="ri-num">04</span><div class="ri-text"><a href="#">Green Tara Mantra — ý nghĩa và lợi ích</a></div></div>
+      <div class="recent-item"><span class="ri-num">05</span><div class="ri-text"><a href="#">Dược Sư Chú — chữa lành thân tâm</a></div></div>
+    </div>
+
+    <!-- TAGS -->
+    <div class="widget">
+      <div class="widget-title">Từ Khóa</div>
+      <div class="tag-cloud">
+        <a href="#">mật tông</a><a href="#">thần chú</a><a href="#">tây tạng</a>
+        <a href="#">quán âm</a><a href="#">mantra</a><a href="#">vajrayana</a>
+        <a href="#">thiền định</a><a href="#">từ bi</a><a href="#">trí tuệ</a>
+        <a href="#">tara</a><a href="#">kim cương</a><a href="#">niệm phật</a>
+        <a href="#">om</a><a href="#">hum</a><a href="#">padmasambhava</a>
+      </div>
+    </div>
+
+    <!-- ADD POST BTN -->
+    <div class="widget" style="text-align:center">
+      <div class="widget-title">Quản Trị</div>
+      <button class="btn-submit" onclick="openModal()" style="margin-top:0">+ Thêm Bài Viết Mới</button>
+    </div>
+
+  </aside>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>☸ <span>Mật Tông Thần Chú</span> — Kho tàng thần chú Phật giáo Mật Tông ☸</p>
+  <p style="margin-top:6px;font-size:0.8rem">Tất cả nội dung mang tính tham khảo và chia sẻ Pháp.</p>
+</footer>
+
+<!-- FAB -->
+<button class="fab" onclick="openModal()">
+  <span>✎</span>
+  <span class="fab-tooltip">THÊM BÀI VIẾT</span>
+</button>
+
+<!-- TOAST -->
+<div id="toast">✓ Đã lưu bài viết!</div>
+
+<!-- MODAL: ADD POST -->
+<div id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3>✎ THÊM BÀI VIẾT MỚI</h3>
+
+    <div class="form-group">
+      <label>Tiêu Đề Thần Chú</label>
+      <input type="text" id="f-title" placeholder="VD: OM MANI PADME HUM — Lục Tự Đại Minh Chú">
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label>Danh Mục</label>
+        <select id="f-cat">
+          <option>Quán Âm Bồ Tát</option>
+          <option>Văn Thù Sư Lợi</option>
+          <option>Kim Cương Thừa</option>
+          <option>Phật Mẫu Tara</option>
+          <option>Địa Tạng Vương</option>
+          <option>Phổ Hiền Bồ Tát</option>
+          <option>Dược Sư Phật</option>
+          <option>A Di Đà Phật</option>
+          <option>Khác</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Ngày Đăng</label>
+        <input type="date" id="f-date">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Chữ Thần Chú (Sanskrit / Tây Tạng)</label>
+      <input type="text" id="f-mantra" placeholder="VD: OM TARE TUTTARE TURE SOHA">
+    </div>
+
+    <div class="form-group">
+      <label>Nội Dung Bài Viết</label>
+      <textarea id="f-content" rows="5" placeholder="Giải thích ý nghĩa, công năng, cách trì tụng thần chú..."></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Link Video YouTube (ID hoặc URL đầy đủ)</label>
+      <input type="text" id="f-yt" placeholder="VD: dQw4w9WgXcQ hoặc https://youtu.be/dQw4w9WgXcQ">
+    </div>
+
+    <div class="form-group">
+      <label>Tags (phân cách bằng dấu phẩy)</label>
+      <input type="text" id="f-tags" placeholder="VD: mật tông, quán âm, tây tạng">
+    </div>
+
+    <button class="btn-submit" onclick="submitPost()">☸ ĐĂNG BÀI VIẾT</button>
+  </div>
+</div>
+
+<script>
+  // ── SET TODAY'S DATE ──
+  document.getElementById('f-date').valueAsDate = new Date();
+
+  // ── MODAL ──
+  function openModal() {
+    document.getElementById('modal-overlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('modal-overlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modal-overlay').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+
+  // ── YOUTUBE LAZY LOAD ──
+  function loadYT(el, id) {
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+    iframe.frameBorder = '0';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    iframe.allowFullscreen = true;
+    iframe.style.cssText = 'position:absolute;top:0;left:0;width:100%;height:100%;border:0;';
+
+    const wrapper = document.createElement('div');
+    wrapper.style.cssText = 'position:relative;padding-bottom:56.25%;height:0;overflow:hidden;';
+    wrapper.appendChild(iframe);
+
+    el.parentNode.replaceChild(wrapper, el);
+  }
+
+  // ── SUBMIT NEW POST ──
+  let postCount = 5;
+  function submitPost() {
+    const title   = document.getElementById('f-title').value.trim();
+    const cat     = document.getElementById('f-cat').value;
+    const mantra  = document.getElementById('f-mantra').value.trim();
+    const content = document.getElementById('f-content').value.trim();
+    const yt      = document.getElementById('f-yt').value.trim();
+    const date    = document.getElementById('f-date').value;
+
+    if (!title) { alert('Vui lòng nhập tiêu đề!'); return; }
+
+    postCount++;
+    const ytId = extractYTId(yt);
+
+    const card = document.createElement('article');
+    card.className = 'post-card';
+    card.style.animationDelay = '0s';
+
+    let videoHTML = '';
+    if (ytId) {
+      videoHTML = `
+        <div class="video-block">
+          <div class="yt-thumb" onclick="loadYT(this, '${ytId}')">
+            <img src="https://img.youtube.com/vi/${ytId}/hqdefault.jpg" alt="${title}">
+            <div class="play-btn">▶</div>
+            <div class="vid-title">${title}</div>
+          </div>
+        </div>`;
+    }
+
+    const mantraLabel = mantra ? `<div style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-light);font-size:1rem;margin-bottom:8px;">${mantra}</div>` : '';
+
+    card.innerHTML = `
+      <div class="post-card-num">${String(postCount).padStart(2,'0')}</div>
+      <div class="post-card-body">
+        <span class="post-tag">${cat}</span>
+        <h3>${title}</h3>
+        ${mantraLabel}
+        <p class="excerpt">${content || 'Chưa có nội dung.'}</p>
+        ${videoHTML}
+        <div class="post-meta" style="margin-top:14px">
+          <span>📅 ${date || 'Hôm nay'}</span>
+          <span>🏷️ ${cat}</span>
+          <a href="#" class="btn-read" style="margin-left:auto">Đọc Thêm →</a>
+        </div>
+      </div>`;
+
+    // Insert before pagination
+    const pagination = document.querySelector('.pagination');
+    pagination.parentNode.insertBefore(card, pagination);
+
+    // Reset form
+    ['f-title','f-mantra','f-content','f-yt','f-tags'].forEach(id => {
+      document.getElementById(id).value = '';
+    });
+
+    closeModal();
+    showToast('✓ Đã đăng bài viết thành công!');
+  }
+
+  function extractYTId(input) {
+    if (!input) return '';
+    const patterns = [
+      /youtu\.be\/([^?&\s]+)/,
+      /youtube\.com\/watch\?v=([^&\s]+)/,
+      /youtube\.com\/embed\/([^?&\s]+)/,
+      /^([a-zA-Z0-9_-]{11})$/
+    ];
+    for (const p of patterns) {
+      const m = input.match(p);
+      if (m) return m[1];
+    }
+    return '';
+  }
+
+  // ── TOAST ──
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 3000);
+  }
+
+  // ── SEARCH ──
+  function doSearch() {
+    const q = document.getElementById('search-input').value.toLowerCase().trim();
+    if (!q) return;
+    const cards = document.querySelectorAll('.post-card, .post-hero');
+    cards.forEach(c => {
+      const text = c.textContent.toLowerCase();
+      c.style.opacity = text.includes(q) ? '1' : '0.25';
+    });
+  }
+  document.getElementById('search-input').addEventListener('keydown', e => {
+    if (e.key === 'Enter') doSearch();
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.post-card, .post-hero').forEach(c => c.style.opacity = '1');
+      e.target.value = '';
+    }
+  });
+</script>
+</body>
+</html>
